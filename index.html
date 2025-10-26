@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carb Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <h1>Carb Guessing Game</h1>
+        <p>Guess the carbohydrate content (grams) of:</p>
+        <h2 id="food-item">Loading...</h2>
+        <img id="food-image" src="" alt="Food Image" class="food-img"> <!-- Food Image -->
+        <input type="number" id="guess" placeholder="Enter guess">
+        <button onclick="checkGuess()">Submit Guess</button>
+        <p id="message"></p>
+        <p>Score: <span id="score">0</span></p>
+        <button onclick="newFood()">New Food</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
